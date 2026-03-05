@@ -1,4 +1,4 @@
-import { ReportingClient } from "@mj-kiwi/matomo-client";
+import { ReportingClient } from "@iflow-mcp/mj-kiwi-matomo-client";
 import { env } from "./env.js";
 
 let matomoClient: ReportingClient | null = null;
